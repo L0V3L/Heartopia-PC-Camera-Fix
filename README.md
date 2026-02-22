@@ -16,14 +16,13 @@ Um mod desenvolvido para **Heartopia** que corrige a movimentação nativa de c�
 
 ## 📥 Download e Instalação (Para Jogadores)
 
-Fizemos o processo ser o mais simples possível. Você não precisa instalar nada complexo, basta extrair e jogar!
+Fizemos o processo ser o mais simples e seguro possível para você não baixar os arquivos errados.
 
-1. Vá até a aba [**Releases**](../../releases) (no menu lateral direito) e baixe o arquivo `Heartopia_CameraFix_Pronto.zip`.
-2. Abra a pasta principal onde o seu *Heartopia* está instalado no computador.
-3. Extraia **todo o conteúdo** do `.zip` lá dentro (ele já vai colocar a pasta `BepInEx` e o mod nos lugares certos automaticamente).
-4. Abra o jogo normalmente. Pressione a tecla **ALT** para alternar entre o cursor do mouse e a câmera livre 360º!
+👉 **[Clique aqui para acessar a página de Download (Releases)](../../releases/latest)**
 
-*(Nota: Na primeira vez que você abrir o jogo com o mod, ele pode demorar uns 2 minutinhos a mais para carregar numa tela preta. Isso é normal, o sistema está configurando a câmera!)*
+Lá você encontrará:
+1. O arquivo `.dll` do mod pronto para uso.
+2. O **Tutorial Completo e Detalhado** (com o passo a passo exato) de como instalar o BepInEx IL2CPP e o mod no seu jogo.
 
 ---
 
