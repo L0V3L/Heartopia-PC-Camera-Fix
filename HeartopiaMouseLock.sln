@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeartopiaMouseLock", "HeartopiaMouseLock.csproj", "{52F4B613-D8C8-B96D-0B8D-61A8426DDB42}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52F4B613-D8C8-B96D-0B8D-61A8426DDB42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52F4B613-D8C8-B96D-0B8D-61A8426DDB42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52F4B613-D8C8-B96D-0B8D-61A8426DDB42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52F4B613-D8C8-B96D-0B8D-61A8426DDB42}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6C3179B0-AC6E-4E31-935C-50B23037DA5A}
+	EndGlobalSection
+EndGlobal
